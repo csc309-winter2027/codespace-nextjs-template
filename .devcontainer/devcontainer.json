@@ -1,6 +1,9 @@
 {
   "name": "Next.js TypeScript Codespace",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "forwardPorts": [3000],
   "customizations": {
     "vscode": {
@@ -8,15 +11,6 @@
         "humao.rest-client",
         "esbenp.prettier-vscode"
       ]
-    },
-    "codespaces": {
-      "repositories": {
-        "csc309-winter2027/*": {
-          "permissions": {
-            "contents": "write"
-          }
-        }
-      }
     }
   },
   "postCreateCommand": "npm install"
