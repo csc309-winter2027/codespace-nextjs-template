@@ -8,6 +8,15 @@
         "humao.rest-client",
         "esbenp.prettier-vscode"
       ]
+    },
+    "codespaces": {
+      "repositories": {
+        "csc309-winter2027/*": {
+          "permissions": {
+            "contents": "write"
+          }
+        }
+      }
     }
   },
   "postCreateCommand": "npm install"
